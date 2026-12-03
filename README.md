@@ -2,6 +2,12 @@
 
 # Clip Loom
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-clip-loom — Clip Loom — clipboard programs you can read: strip tracking, tidy text, keep what matters. Weft-8 on the Loom." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -69,7 +75,6 @@ The program suite runs **every example each program ships** on the real machine,
 empty clipboard, text with no `?`, a run of five spaces, and a 120-character paragraph that must wrap
 into four lines with no character lost. It also checks the programs **bite**: delete the `?` comparison
 from program 01 and the example that says the query must go starts failing.
-
 
 ## The Weft-8 family
 
